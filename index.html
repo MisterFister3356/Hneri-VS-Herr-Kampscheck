@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Henri VS Herr Trude Kampscheck</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: 'Arial Black', Impact, sans-serif;
+      background: linear-gradient(270deg, #ff004c, #ffcc00, #00e0ff);
+      background-size: 600% 600%;
+      animation: bgMove 10s ease infinite;
+      color: white;
+      text-align: center;
+    }
+
+    @keyframes bgMove {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+
+    header {
+      padding: 60px 20px 30px;
+    }
+
+    h1 {
+      font-size: 3.5rem;
+      text-transform: uppercase;
+      animation: pulse 1.5s infinite;
+      text-shadow: 0 0 20px black;
+    }
+
+    @keyframes pulse {
+      0% { transform: scale(1); }
+      50% { transform: scale(1.05); }
+      100% { transform: scale(1); }
+    }
+
+    .info {
+      font-size: 1.5rem;
+      margin: 20px 0 40px;
+    }
+
+    .fighters {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 30px;
+      flex-wrap: wrap;
+      padding-bottom: 60px;
+    }
+
+    .fighter {
+      background: rgba(0,0,0,0.6);
+      border-radius: 20px;
+      padding: 20px;
+      width: 280px;
+      animation: float 3s ease-in-out infinite;
+    }
+
+    .fighter:nth-child(2) {
+      animation-delay: 1.5s;
+    }
+
+    @keyframes float {
+      0% { transform: translateY(0); }
+      50% { transform: translateY(-15px); }
+      100% { transform: translateY(0); }
+    }
+
+    .fighter img {
+      width: 100%;
+      border-radius: 15px;
+      border: 4px solid #ffcc00;
+    }
+
+    .vs {
+      font-size: 4rem;
+      animation: shake 0.8s infinite;
+      text-shadow: 0 0 15px red;
+    }
+
+    @keyframes shake {
+      0% { transform: rotate(0deg); }
+      25% { transform: rotate(2deg); }
+      50% { transform: rotate(0deg); }
+      75% { transform: rotate(-2deg); }
+      100% { transform: rotate(0deg); }
+    }
+
+    footer {
+      font-size: 1.2rem;
+      padding-bottom: 40px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Henri VS Herr Kampscheck</h1>
+    <div class="info">🥊 BOXKAMPF<br>📅 26.03.2026<br>📍 Schulhof</div>
+  </header>
+
+  <section class="fighters">
+    <div class="fighter">
+      <img src="henri.png" alt="Henri">
+      <h2>Henri</h2>
+    </div>
+
+    <div class="vs">VS</div>
+
+    <div class="fighter">
+      <img src="Trude Bild.png" alt="Herr Trude Kampscheck">
+      <h2>Herr Trude Kampscheck</h2>
+    </div>
+  </section>
+
+  <footer>
+    🔥 DAS EVENT DES JAHRES 🔥
+  </footer>
+
+</body>
+</html>
